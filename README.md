@@ -30,7 +30,7 @@ Safety principle applied in all exercises: stop buttons, emergency stops and ove
 | 01 | [Start/stop of an extractor fan](01-start-stop/) | Self-holding, overload relay, pilot lights | ✅ Basic · ✅ Extension |
 | 02 | [Reversing a sliding door motor](02-reversing/) | Interlocking (software + hardware), SET/RESET, timers, limit switches, sensor fault detection | ✅ v3 |
 | 03 | [Star-delta start of a compressor](03-star-delta/) | Timers (TON), sequence, SET/RESET, interlocking (software + hardware), power circuit, counters (CTU) | ✅ Basic · ✅ Extension |
-| 04 | Pedestrian traffic light | GRAFCET, sequences, blinking | ⏳ |
+| 04 | [Traffic light with pedestrian push button](04-traffic-light/) | GRAFCET, sequences, steps with SET/RESET, timers | ✅ Basic |
 | 05 | Part counter on a packaging line | Counters (CTU), edge detection | ⏳ |
 | 06 | Conveyor with ejector cylinder | GRAFCET → LD (set/reset) and SFC, emergency stop, fault timeouts | ⏳ |
 | 07 | Sump with two alternating pumps | Hysteresis, pump alternation, alarms | ⏳ |
