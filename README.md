@@ -31,7 +31,7 @@ Safety principle applied in all exercises: stop buttons, emergency stops and ove
 | 02 | [Reversing a sliding door motor](02-reversing/) | Interlocking (software + hardware), SET/RESET, timers, limit switches, sensor fault detection | ✅ v3 |
 | 03 | [Star-delta start of a compressor](03-star-delta/) | Timers (TON), sequence, SET/RESET, interlocking (software + hardware), power circuit, counters (CTU) | ✅ Basic · ✅ Extension |
 | 04 | [Traffic light with pedestrian push button](04-traffic-light/) | GRAFCET, sequences, steps with SET/RESET, timers | ✅ Basic · ✅ Extension |
-| 05 | Part counter on a packaging line | Counters (CTU), edge detection | ⏳ |
+| 05 | [Bottle counter on a packaging line](05-bottle-counter/) | Counters (CTU), start/stop memory, automatic restart | ✅ Basic |
 | 06 | Conveyor with ejector cylinder | GRAFCET → LD (set/reset) and SFC, emergency stop, fault timeouts | ⏳ |
 | 07 | Sump with two alternating pumps | Hysteresis, pump alternation, alarms | ⏳ |
 | 08 | Exercise 6 in Structured Text | ST, CASE state machine | ⏳ |
