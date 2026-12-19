@@ -2,6 +2,7 @@
 
 Hi! I'm **Hugo Segovia**, a student of the Higher Vocational Degree in Electrical Systems and Automation (CFGS) in Valencia, Spain.
 This repository collects the PLC programming exercises I solve on my own, alongside my studies, to build real automation skills.
+See also: [KNX projects](https://github.com/hugo-segovia/knx-projects) – home and building automation with ETS6.
 
 **Goal:** start a Bachelor's degree in Electrical Engineering – Automation & Industrial IoT at TH Mannheim (Germany) in 2028.
 
